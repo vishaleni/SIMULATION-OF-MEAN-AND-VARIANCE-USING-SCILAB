@@ -23,9 +23,17 @@ mean and variance of the computed function values.
  If any Error, correct it in code and execute again 
  Verify the generated results
 # CALCULATION 
+<img width="561" height="396" alt="image" src="https://github.com/user-attachments/assets/9faa1efa-d6d9-47cf-9f9c-3f1011d3a6b1" />
 
 
 # TABULATION 
+<img width="487" height="863" alt="image" src="https://github.com/user-attachments/assets/ecbce0b8-492e-460e-9e6f-1a4e55d3c721" />
+<img width="422" height="250" alt="image" src="https://github.com/user-attachments/assets/0790b58f-eb47-4078-9bdf-7970a4f43800" />
+
+
 
 
 # RESULT 
+<img width="545" height="870" alt="image" src="https://github.com/user-attachments/assets/abb3cc4a-af3a-47c6-a03e-de6192211054" />
+
+
